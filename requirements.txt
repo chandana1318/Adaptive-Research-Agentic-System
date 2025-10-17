@@ -1,0 +1,10 @@
+langgraph 
+langchain 
+langchain_groq
+langchain_community
+neo4j 
+tavily-python 
+pandas
+streamlit
+langchain_google_genai
+python-dotenv
